@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-wallet-gradient {
+    background: linear-gradient(
+      90deg,
+      rgba(227, 116, 52, 1) 0%,
+      rgba(195, 65, 65, 1) 65%,
+      rgba(153, 52, 71, 1) 100%
+    );
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .bg-nav-gradient {
+    background: linear-gradient(
+      90deg, 
+      rgb(9, 147, 216) 0%, 
+      rgb(0, 106, 182) 50%, 
+      rgba(23, 50, 100, 1) 100%
+    );
+  }
+}
+
+@layer components {
+  /* Using standard CSS instead of @apply */
+  .upload-form-container {
+    background: linear-gradient(
+      90deg, 
+      rgb(10, 117, 170) 0%, 
+      rgb(13, 88, 142) 50%, 
+      rgb(32, 62, 119) 100%
+    );
+    padding: 2rem;
+    border-radius: 1.5rem;
+    max-width: 32rem; /* 512px / max-w-lg */
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  }
+
+  .upload-input {
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    color: white;
+    outline: none;
+    transition: all 0.2s;
+  }
+
+  .upload-input:focus {
+    border-color: rgba(9, 147, 216, 1);
+    background-color: rgba(255, 255, 255, 0.15);
+  }
+
+  .upload-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.7);
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+    display: block;
+  }
+
+  .upload-button-primary {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 1rem;
+    color: white;
+    font-weight: 700;
+    font-size: 1.125rem;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+  }
+
+  .upload-button-primary:hover {
+    filter: brightness(1.1);
+  }
+
+  .upload-button-primary:active {
+    transform: scale(0.98);
+  }
+
+  .upload-button-primary:disabled {
+    background: #4b5563 !important;
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .upload-file-picker-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px dashed rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+
+  .upload-file-picker-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(227, 116, 52, 1); /* Brand Orange */
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    90deg,
+    rgb(77, 77, 110) 0%,
+    rgb(57, 54, 67) 65%,
+    rgb(30, 29, 32) 100%
+  );
+  color: white;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
